@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Colocar seu Site na Internet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7f9;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #6d4c41;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #ffb300;
+        }
+        
+        h2 {
+            color: #8d6e63;
+            margin: 25px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .step {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #ffb300;
+        }
+        
+        .step-number {
+            background: #ffb300;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+        }
+        
+        .option-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .card {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .card h3 {
+            color: #6d4c41;
+            margin-bottom: 15px;
+        }
+        
+        .pros-cons {
+            margin: 15px 0;
+        }
+        
+        .pros-cons ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        .pros-cons li:before {
+            content: "•";
+            color: #4caf50;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        .cons li:before {
+            color: #f44336;
+        }
+        
+        .button {
+            display: inline-block;
+            background: #ffb300;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+        
+        .button:hover {
+            background: #ff8f00;
+        }
+        
+        .tip {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            border-left: 4px solid #2196f3;
+        }
+        
+        @media (max-width: 768px) {
+            .option-cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Como Colocar o Site da Sua Mãe na Internet</h1>
+        
+        <p>Parabéns por criar o site! Agora você precisa hospedá-lo para que outras pessoas possam acessá-lo. Aqui estão as melhores opções:</p>
+        
+        <h2>Opções de Hospedagem</h2>
+        
+        <div class="option-cards">
+            <div class="card">
+                <h3>Netlify (Recomendado)</h3>
+                <p>Plataforma simples e gratuita para colocar sites no ar rapidamente.</p>
+                <div class="pros-cons">
+                    <strong>Vantagens:</strong>
+                    <ul>
+                        <li>Grátis para uso básico</li>
+                        <li>Fácil de usar (arraste e solte)</li>
+                        <li>Rápido e confiável</li>
+                        <li>Suporte a domínio personalizado</li>
+                    </ul>
+                </div>
+                <a href="https://www.netlify.com/" class="button" target="_blank">Acessar Netlify</a>
+            </div>
+            
+            <div class="card">
+                <h3>GitHub Pages</h3>
+                <p>Hospedagem gratuita para projetos vinculados ao GitHub.</p>
+                <div class="pros-cons">
+                    <strong>Vantagens:</strong>
+                    <ul>
+                        <li>Totalmente gratuito</li>
+                        <li>Integrado com GitHub</li>
+                        <li>Boa para projetos de código aberto</li>
+                    </ul>
+                </div>
+                <a href="https://pages.github.com/" class="button" target="_blank">Acessar GitHub Pages</a>
+            </div>
+        </div>
+        
+        <h2>Tutorial Passo a Passo - Netlify</h2>
+        
+        <div class="step">
+            <h3><span class="step-number">1</span> Crie uma conta no Netlify</h3>
+            <p>Acesse <a href="https://www.netlify.com/" target="_blank">netlify.com</a> e clique em "Sign up". Você pode se registrar com email, GitHub ou Google.</p>
+        </div>
+        
+        <div class="step">
+            <h3><span class="step-number">2</span> Faça o upload do site</h3>
+            <p>No painel do Netlify, arraste e solte a pasta com os arquivos do seu site (o arquivo HTML, imagens, etc.).</p>
+        </div>
+        
+        <div class="step">
+            <h3><span class="step-number">3</span> Pronto! Seu site está no ar</h3>
+            <p>O Netlify vai fornecer um link para seu site (algo como "meusite-incrivel.netlify.app"). Você já pode compartilhar este link.</p>
+        </div>
+        
+        <div class="step">
+            <h3><span class="step-number">4</span> (Opcional) Use um domínio personalizado</h3>
+            <p>Se quiser um domínio próprio (ex: artesdamamae.com.br), compre um em registradores como Registro.br e configure no Netlify.</p>
+        </div>
+        
+        <div class="tip">
+            <strong>Dica:</strong> Antes de hospedar, teste seu site localmente abrindo o arquivo HTML no navegador para garantir que tudo funciona corretamente.
+        </div>
+        
+        <h2>Próximos Passos</h2>
+        
+        <ul>
+            <li>Adicione fotos reais dos produtos</li>
+            <li>Atualize os preços e descrições</li>
+            <li>Adicione as redes sociais corretas</li>
+            <li>Teste em diferentes dispositivos</li>
+            <li>Compartilhe o link com amigos e familiares</li>
+        </ul>
+        
+        <div class="tip">
+            <strong>Dica de Marketing:</strong> Peça para amigos e familiares compartilharem nas redes sociais. Isso vai ajudar a divulgar os produtos da sua mãe!
+        </div>
+    </div>
+</body>
+</html>
